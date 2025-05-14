@@ -1,5 +1,3 @@
-# Apresentação
-
 ## Problema
 
 Nosso projeto visa analisar e prever quantitativamente os acidentes de trabalho utilizando dados de Comunicações de Acidente de Trabalho (CAT) disponibilizados pelo governo brasileiro, com foco na regressão para estimar o número de ocorrências por região e ocupação (CBO) no Brasil.
